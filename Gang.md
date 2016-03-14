@@ -1,0 +1,2 @@
+In this mod, a gang is composed by groups of people with weapons, which make money by controlling parts of town. This money can be spent to increase their firepower.
+Gangs have names, money, a color and members. The player's gang does not have a specific stockpile of resources like the AI gangs; the character the player is controlling provides, and receives, gang resources.
