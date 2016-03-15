@@ -9,6 +9,7 @@ If you've renamed your gang, you have probably noticed the other options in the 
 * You do not have registered any member variation.
 
 In order to have other gang members in your gang other than yourself, you must register them! That is possible via the _Gang Member Registration Controls Menu_, opened by default with **Shift + B** (you must have a pedestrian in front of you for the menu to open).
+
 When the registration menu is opened, the pedestrian in front of you will be thrown upwards by a water hydrant explosion; that is just to point out that ped has been selected.
 
 The menu has several options referring to saving aspects of the ped. For example, if you'd like your gang members who use the selected ped variation to all wear the same shirt and of the same color, you should select the "Save torso variation" and "Save torso variation color" options. The "Member Color" and "Member Dressing Style" options don't really matter when registering members for your gang.
@@ -18,5 +19,7 @@ After setting up which aspects of the ped you'd like to save, select the "Save p
 ## Taking over Zones
 
 The main source of income for a gang, in this mod, is the control of zones of San Andreas. Owning at least one territory also allows you to call for backup anytime (using the options cited in the beginning of the _Registering Gang Members_ topic).
+
 In order to take one, you must first enter a zone that isn't already controlled by your faction (it can be neutral or not). You can toggle the displaying of zone blips in your map by pressing **CTRL + N**; it may help find zones which haven't been taken yet.
+
 Once a zone of your liking has been found, open the _Zone Controls Menu_, and select the "Take current zone" option. There is a cost of $10000 to take a neutral zone, but it becomes instantly yours. When trying to take an enemy territory, the cost is smaller, but a gang war will begin instead, and you'll have to survive the enemy attack in order to claim the zone for your gang.
