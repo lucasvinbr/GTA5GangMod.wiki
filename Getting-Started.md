@@ -34,6 +34,8 @@ Strategies should be made in order to increase the odds of surviving the war. A 
 
 You can press **J** again to return to the protagonist and, if dead as a member, **spacebar** to take control of another member nearby (if there isn't any around, you will take control of a parachuting member).
 
+Another good practice is to call members to follow and protect you: aim at a member and press **H** to make him/her join your group (if he/she already is in it, he/she will leave your group).
+
 ## Conclusion
 
 This concludes this mod's introduction. After reading this, you should be able to handle yourself and your gang. A good way to learn more is to look at the menus cited in this page; most options should have descriptive tooltips.
