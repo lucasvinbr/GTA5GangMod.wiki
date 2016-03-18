@@ -30,7 +30,7 @@ Gang wars are inevitable in this mod, and can define which gang will triumph ove
 
 During the war, the enemy will attempt to take you down at all costs; if that happens, it means defeat for your gang. Therefore, survival is an essential part of victory in a gang war.
 
-Strategies should be made in order to increase the odds of surviving the war. A good way to start is to hide or stay away from the war zone as the protagonist (Michael, Franklin or Trevor) and "mind control" a friendly gang member (aim at the member with a weapon and press **J**) to deal with the enemy. If the controlled member dies, the war won't end, making it less dangerous to take greater risks. Keep in mind, however, that the war will still end if the protagonist dies, even if you weren't controlling him at the time of death!
+Strategies should be made in order to increase the odds of surviving the war. A good way to start is to hide or stay away from the war zone as the protagonist (Michael, Franklin or Trevor) and "mind control" a friendly gang member (aim at the member with a weapon and press the **J Button**) to deal with the enemy. If the controlled member dies, the war won't end, making it less dangerous to take greater risks. Keep in mind, however, that the war will still end if the protagonist dies, even if you weren't controlling him at the time of death!
 
 You can press the **J Button** again to return to the protagonist and, if dead as a member, **spacebar** to take control of another member nearby (if there isn't any around, you will take control of a parachuting member).
 
