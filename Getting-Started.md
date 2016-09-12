@@ -12,9 +12,9 @@ In order to have other gang members in your gang other than yourself, you must r
 
 When the registration menu is opened, the pedestrian in front of you will be thrown upwards by a water hydrant explosion; that is just to point out that ped has been selected.
 
-The menu has several options referring to saving aspects of the ped. For example, if you'd like your gang members who use the selected ped variation to all wear the same shirt and of the same color, you should select the "Save torso variation" and "Save torso variation color" options. The "Member Color" and "Member Dressing Style" options don't really matter when registering members for your gang.
+The menu has some options referring to saving aspects of the ped. However, the "Member Color" and "Member Dressing Style" options don't really matter when registering members for your gang; they only matter for AI gangs, as they will pick their members according to their color and style (a gang that has the black color as its main color will try to pick members that have been marked with the black color, for example. The same counts for the dressing style). If you don't want to save that ped for AI gangs, you don't have to care about them.
 
-After setting up which aspects of the ped you'd like to save, select the "Save ped type as your gang member" option, and now you should have a member type for your gang. You can register (and remove) other types at any time.
+Select the "Save ped type as your gang member" option, and now you should have a member type for your gang. You can register (and remove) other types at any time.
 
 ## Taking over Zones
 
