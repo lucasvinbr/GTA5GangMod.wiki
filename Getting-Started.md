@@ -16,6 +16,11 @@ The menu has some options referring to saving aspects of the ped. However, the "
 
 Select the "Save ped type as your gang member" option, and now you should have a member type for your gang. You can register (and remove) other types at any time.
 
+## Registering Gang Vehicles
+One thing that should also be done is the registration of a vehicle for your gang: that should make calling backup vehicles possible once you've got a territory.
+To do that, get inside a vehicle you'd like to see your gang members using and open the registration menu (just like when registering peds: **Shift + B**, by default). Picking the "Register Vehicle for your Gang" option should assign that car type to your gang.
+Now, your gang has a vehicle! You can register (and remove) other types at any time, and also register potential vehicles for AI gangs in the same menu.
+
 ## Taking over Zones
 
 The main source of income for a gang, in this mod, is the control of zones of San Andreas. Owning at least one territory also allows you to call for backup anytime (using the options cited in the beginning of the _Registering Gang Members_ topic).
