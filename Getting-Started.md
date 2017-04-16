@@ -29,15 +29,22 @@ The main source of income for a gang, in this mod, is the control of zones of Sa
 
 In order to take one, you must first enter a zone that isn't already controlled by your faction (it can be neutral or not). You can toggle the displaying of zone blips in your map by pressing **CTRL + N**; it may help find zones which haven't been taken yet.
 
-Once a zone of your liking has been found, open the _Zone Controls Menu_, and select the "Take current zone" option. There is a cost of $10000 (it's configurable) to take a neutral zone, but it becomes instantly yours. When trying to take an enemy territory, the cost is smaller, but a gang war will begin instead, and you'll have to survive the enemy attack in order to claim the zone for your gang.
+Once a zone of your liking has been found, open the _Zone Controls Menu_, and select the "Take current zone" option. There is a cost of $4000 (it's configurable) to take a neutral zone, but it becomes instantly yours. When trying to take an enemy territory, the cost is higher and a gang war will begin instead, and you'll have to battle the enemy in order to claim the zone for your gang.
 
 ## Surviving a Gang War
 
 Gang wars are inevitable in this mod, and can define which gang will triumph over the rest. A war begins when a gang attempts to take over another gang's territory.
 
-During the war, the enemy will attempt to take you down at all costs; if that happens, it means defeat for your gang. Therefore, survival is an essential part of victory in a gang war.
+As of update 1.3, wars are based on reinforcements, which are displayed on top of the screen while inside the war zone.
+Members of both gangs will keep spawning close to their spawn points (displayed as blips on the map) for as long as there are reinforcements left.
 
-Strategies should be made in order to increase the odds of surviving the war. A good way to start is to hide or stay away from the war zone as the protagonist (Michael, Franklin or Trevor) and "mind control" a friendly gang member (aim at the member with a weapon and press the **J Button**) to deal with the enemy. If the controlled member dies, the war won't end, making it less dangerous to take greater risks. Keep in mind, however, that the war will still end if the protagonist dies, even if you weren't controlling him at the time of death!
+The number of reinforcements when a war begins are defined by the scale of the attack (the attacker can choose how many members will be used on the war - the attack price rises accordingly) and the level of the attacked zone. The number and level of territories owned by the involved gangs also has a minor influence. It is always a good idea, when attacking, to employ more attackers than the number of defenders.
+
+If the enemy reinforcements (displayed as the red number on top of the screen) go down to 0, it's a victory for you; however, if the allied reinforcements (the blue number) reach 0, it won't immediately be a defeat, but your members will stop spawning. If you die, even while controlling a gang member, then the battle will end as a defeat.
+
+Dying as a protagonist (Michael, Franklin or Trevor) will end the war instantly, but it won't necessarily be a defeat; if your gang was doing well against the enemy, they may still win on their own! You get a battle report once you leave the hospital, telling you what happened and who won the battle.
+
+Strategies should be made in order to increase the odds of winning the war. A good way to start is to hide or stay away from the war zone as the protagonist (Michael, Franklin or Trevor) and "mind control" a friendly gang member (aim at the member with a weapon and press the **J Button**) to deal with the enemy. If the controlled member dies, the war won't end (unless there are 0 allied reinforcements left), making it less dangerous to take greater risks. Keep in mind, however, that the war will still end if the protagonist dies, even if you weren't controlling him at the time of death!
 
 You can press the **J Button** again to return to the protagonist and, if dead as a member, **Spacebar** to take control of another member nearby (if there isn't any around, you will take control of a parachuting member).
 
