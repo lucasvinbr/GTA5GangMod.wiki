@@ -38,9 +38,12 @@ Gang wars are inevitable in this mod, and can define which gang will triumph ove
 As of update 1.3, wars are based on reinforcements, which are displayed on top of the screen while inside the war zone.
 Members of both gangs will keep spawning close to their spawn points (displayed as blips on the map) for as long as there are reinforcements left.
 
-The number of reinforcements when a war begins are defined by the scale of the attack (the attacker can choose how many members will be used on the war - the attack price rises accordingly) and the level of the attacked zone. The number and level of territories owned by the involved gangs also has a minor influence. It is always a good idea, when attacking, to employ more attackers than the number of defenders.
+If you think your gang's spawn point could be placed in a better position, it may be a good idea to replace it:
+In the _Gang Controls Menu_, picking _War Options Menu_, and then the _Set allied spawn point to your position_ option should move your gang's spawn point to your position.
 
 If the enemy reinforcements (displayed as the red number on top of the screen) go down to 0, it's a victory for you; however, if the allied reinforcements (the blue number) reach 0, it won't immediately be a defeat, but your members will stop spawning. If you die, even while controlling a gang member, then the battle will end as a defeat.
+
+The number of reinforcements when a war begins is defined by the scale of the attack (the attacker can choose how many members will be used on the war - the attack price rises accordingly) and the level of the attacked zone. The number and level of territories owned by the involved gangs also has a minor influence. It is always a good idea, when attacking, to employ more attackers than the number of defenders.
 
 Dying as a protagonist (Michael, Franklin or Trevor) will end the war instantly, but it won't necessarily be a defeat; if your gang was doing well against the enemy, they may still win on their own! You get a battle report once you leave the hospital, telling you what happened and who won the battle.
 
