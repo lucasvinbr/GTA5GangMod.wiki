@@ -9,3 +9,5 @@ BaseNumKillsBeforeWarVictory and extraKillsPerTurfValue affect both the attacker
 -ticksBetweenGangMemberAIUpdates controls how often gang members "think" (bigger value = less often)
 
 -numSpawnsReservedForCarsDuringWars makes at least some cars spawn during wars
+
+-spawnedMemberLimit defines the maximum number of members from all gangs coexisting at any time
