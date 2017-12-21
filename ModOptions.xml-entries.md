@@ -2,11 +2,11 @@ This page attempts to list some of the options from ModOptions and explain a bit
 
 ## War-related
 
-- **baseNumKillsBeforeWarVictory** should be the minimum number of reinforcements in a war
+- **baseNumKillsBeforeWarVictory** should be the minimum number of reinforcements (the number shown on the top of the screen) in a war. A gang with no territory and no gang strength upgrades should be able to employ an amout close to this when doing a light attack.
 
-- **extraKillsPerTurfValue** adds its value to the number of reinforcements for every level of the war zone
+- **extraKillsPerTurfValue** adds its value to the number of reinforcements for every level of the war zone.
 
-- **BaseNumKillsBeforeWarVictory** and **extraKillsPerTurfValue** affect both the attackers and defenders - for the attackers, the "Turf value" is actually the attack strength: massive, light etc. Some other variables, like general gang strength also affect reinforcements, but their impact is minor.
+**BaseNumKillsBeforeWarVictory** and **extraKillsPerTurfValue** affect both the attackers and defenders - for the attackers, the "Turf value" is actually the attack strength: massive, light etc. Some other variables, like general gang strength also affect reinforcements, but their impact is minor.
 
 - **numSpawnsReservedForCarsDuringWars** reserves, during wars, a part of the spawnedMemberLimit for spawning cars. The bigger this value, the greater the amount of cars you'll see in a war. Setting this to a value too close or greater than the spawnedMemberLimit value can make the war "slow", with cars laying around and few or no members fighting on foot.
 
