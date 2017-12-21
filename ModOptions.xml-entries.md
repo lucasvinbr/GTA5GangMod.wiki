@@ -8,7 +8,7 @@ This page attempts to list some of the options from ModOptions and explain a bit
 
 - **BaseNumKillsBeforeWarVictory** and **extraKillsPerTurfValue** affect both the attackers and defenders - for the attackers, the "Turf value" is actually the attack strength: massive, light etc. Some other variables, like general gang strength also affect reinforcements, but their impact is minor.
 
--**numSpawnsReservedForCarsDuringWars** reserves, during wars, a part of the spawnedMemberLimit for spawning cars. The bigger this value, the greater the amount of cars you'll see in a war. Setting this to a value too close or greater than the spawnedMemberLimit value can make the war "slow", with cars laying around and few or no members fighting on foot.
+- **numSpawnsReservedForCarsDuringWars** reserves, during wars, a part of the spawnedMemberLimit for spawning cars. The bigger this value, the greater the amount of cars you'll see in a war. Setting this to a value too close or greater than the spawnedMemberLimit value can make the war "slow", with cars laying around and few or no members fighting on foot.
 
 - **emptyZoneDuringWar**, when true, attempts to stop civilian peds and cars from spawning during wars (currently, sometimes they end up spawning anyway).
 
