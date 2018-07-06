@@ -2,7 +2,7 @@ This page attempts to list some of the options from ModOptions and explain a bit
 
 ## War-related
 
-- **baseNumKillsBeforeWarVictory** should be the minimum number of reinforcements (the number shown on the top of the screen) in a war. A gang with no territory and no gang strength upgrades should be able to employ an amout close to this when doing a light attack.
+- **baseNumKillsBeforeWarVictory** should be the minimum number of reinforcements (the number shown on the top of the screen) in a war. A gang with no territory and no gang strength upgrades should be able to employ an amount close to this when doing a light attack.
 
 - **extraKillsPerTurfValue** adds its value to the number of reinforcements for every level of the war zone.
 
