@@ -31,4 +31,4 @@ This page attempts to list some of the options from ModOptions and explain a bit
 
 - **extraProfitForAIGangsFactor** multiplies the reward money from wars for the AI gangs: for example, if the AI wins a war and extraProfitForAIGangsFactor is 1.5, it gets the reward the player's gang would receive, but multiplied by 1.5. Setting this to a value smaller than 1 should make them receive less than the player from wars. This entry currently does not affect the rewards from territories.
 
-- **ticksBetweenTurfRewards** defines how often all gangs should get the money from the zones they own. This affects all gangs.
+- **msTimeBetweenTurfRewards** defines how often (in miliseconds) all gangs should get the money from the zones they own. This affects all gangs.
