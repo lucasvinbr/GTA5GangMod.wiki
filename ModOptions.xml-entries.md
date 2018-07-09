@@ -22,7 +22,7 @@ This page attempts to list some of the options from ModOptions and explain a bit
 
 - **ticksBetweenGangAIUpdates** controls how often enemy gangs "think" (one Gang AI tick) about what they should do next, be it upgrading their zones or members or taking over another zone (bigger value = less often). Increasing this value makes the AI evolve more slowly and attack less often, but it doesn't affect the speed at which they receive money from their zones (that is controlled by ticksBetweenTurfRewards).
 
-- **minGangAITicksBetweenBattlesWithSameGang** exists to prevent one gang from attacking the player's zones repeatedly. It forces that Ai Gang to run a number of AI ticks (see ticksBetweenGangAIUpdates) greater or equal to this value before being able to attack the player's zones again. Reducing the value of ticksBetweenGangAIUpdates and not increasing this value accordingly, or reducing it, will reduce its effect, allowing the same gang to start a war against the player more often.
+- **minMsTimeBetweenAttacksOnPlayerTurf** exists to prevent gangs from attacking the player's zones repeatedly. After an attack on the player, all AI Gangs will have to wait for at least this amount of time (measured in miliseconds) before attacking the player again.
 
 ## Gang Money
 
