@@ -20,7 +20,7 @@ This page attempts to list some of the options from ModOptions and explain a bit
 
 ## Gangs
 
--**maxCoexistingGangs** sets how many gangs can exist at the same time. It doesn't remove gangs if the number is set to a value smaller than the number of gangs already spawned (you can remove a gang by editing the GangData.xml file).
+- **maxCoexistingGangs** sets how many gangs can exist at the same time. It doesn't remove gangs if the number is set to a value smaller than the number of gangs already spawned (you can remove a gang by editing the GangData.xml file).
 
 ## AI Gangs
 
