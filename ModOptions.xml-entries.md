@@ -18,6 +18,10 @@ This page attempts to list some of the options from ModOptions and explain a bit
 
 - **spawnedMemberLimit** defines the maximum number of members from all gangs coexisting at any time.
 
+## Gangs
+
+-**maxCoexistingGangs** sets how many gangs can exist at the same time. It doesn't remove gangs if the number is set to a value smaller than the number of gangs already spawned (you can remove a gang by editing the GangData.xml file).
+
 ## AI Gangs
 
 - **ticksBetweenGangAIUpdates** controls how often enemy gangs "think" (one Gang AI tick) about what they should do next, be it upgrading their zones or members or taking over another zone (bigger value = less often). Increasing this value makes the AI evolve more slowly and attack less often, but it doesn't affect the speed at which they receive money from their zones (that is controlled by ticksBetweenTurfRewards).
