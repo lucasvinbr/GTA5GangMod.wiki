@@ -32,7 +32,7 @@ These entries take the "maxTurfValue" entry (sets max turf level) in considerati
 
 ## AI Gangs
 
-- **ticksBetweenGangAIUpdates** controls how often enemy gangs "think" (one Gang AI tick) about what they should do next, be it upgrading their zones or members or taking over another zone (bigger value = less often). Increasing this value makes the AI evolve more slowly and attack less often, but it doesn't affect the speed at which they receive money from their zones (that is controlled by ticksBetweenTurfRewards).
+- **ticksBetweenGangAIUpdates** controls how often enemy gangs "think" (one Gang AI tick) about what they should do next, be it upgrading their zones or members or taking over another zone (bigger value = less often). Increasing this value makes the AI evolve more slowly and attack less often, but it doesn't affect the speed at which they receive money from their zones (that is controlled by **msTimeBetweenTurfRewards**).
 
 - **minMsTimeBetweenAttacksOnPlayerTurf** exists to prevent gangs from attacking the player's zones repeatedly. After an attack on the player, all AI Gangs will have to wait for at least this amount of time (measured in miliseconds) before attacking the player again.
 
