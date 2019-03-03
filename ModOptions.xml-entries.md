@@ -1,5 +1,13 @@
 This page attempts to list some of the options from ModOptions and explain a bit about what their effect is.
 
+## Wanted Levels in Gang-Controlled Zones
+
+These entries take the "maxTurfValue" entry (sets max turf level) in consideration; if the max level is 1, all zones should start "maxed" already.
+
+- **minWantedFactorWhenInGangTurf** affects the "wanted factor", which should affect how fast you get wanted levels when committing crimes. By default, this is 0, making it almost impossible to get wanted levels in a "maxed" turf. If you set this to 1, this feature won't have any effect on wanted levels.
+
+- **maxWantedLevelInMaxedGangTurf**, as its name says, sets the maximum amount of wanted stars you can get while in a max-level turf. Setting it to 0 results in a "never wanted" effect in maxed zones; setting it to 5 will make the zones' levels have no effect.
+
 ## War-related
 
 - **baseNumKillsBeforeWarVictory** should be the minimum number of reinforcements (the number shown on the top of the screen) in a war. A gang with no territory and no gang strength upgrades should be able to employ an amount close to this when doing a light attack.
@@ -10,7 +18,7 @@ This page attempts to list some of the options from ModOptions and explain a bit
 
 - **numSpawnsReservedForCarsDuringWars** reserves, during wars, a part of the spawnedMemberLimit for spawning cars. The bigger this value, the greater the amount of cars you'll see in a war. Setting this to a value too close or greater than the spawnedMemberLimit value can make the war "slow", with cars laying around and few or no members fighting on foot.
 
-- **emptyZoneDuringWar**, when true, attempts to stop civilian peds and cars from spawning during wars (currently, sometimes they end up spawning anyway).
+- **emptyZoneDuringWar**, when true, attempts to stop civilian peds and cars from spawning during wars.
 
 ## Members
 
