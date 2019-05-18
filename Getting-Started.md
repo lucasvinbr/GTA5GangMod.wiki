@@ -29,7 +29,7 @@ The main source of income for a gang, in this mod, is the control of zones of Sa
 
 In order to take one, you must first enter a zone that isn't already controlled by your faction (it can be neutral or not). You can toggle the displaying of zone blips in your map by pressing **CTRL + N**; it may help find zones which haven't been taken yet.
 
-Once a zone of your liking has been found, open the _Zone Controls Menu_, and select the "Take current zone" option. There is a cost of $4000 (it's configurable) to take a neutral zone, but it becomes instantly yours. When trying to take an enemy territory, the cost is higher and a gang war will begin instead, and you'll have to battle the enemy in order to claim the zone for your gang.
+Once a zone of your liking has been found, open the _Zone Controls Menu_, and select the "Take current zone" option. There is a cost (it's configurable) for taking a neutral zone, but it becomes instantly yours. When trying to take an enemy territory, the cost is higher and a gang war will begin instead, and you'll have to battle the enemy in order to claim the zone for your gang.
 
 ## Surviving a Gang War
 
@@ -41,7 +41,7 @@ Members of both gangs will keep spawning close to their spawn points (displayed 
 If you think your gang's spawn point could be placed in a better position, it may be a good idea to replace it:
 In the _Gang Controls Menu_, picking _War Options Menu_, and then the _Set allied spawn point to your position_ option should move your gang's spawn point to your position.
 
-If the enemy reinforcements (displayed as the red number on top of the screen) go down to 0, it's a victory for you; however, if the allied reinforcements (the blue number) reach 0, it won't immediately be a defeat, but your members will stop spawning. If you die, even while controlling a gang member, then the battle will end as a defeat.
+If the enemy reinforcements (displayed as the red number on top of the screen) go down to 0, it's a victory for you; however, if the allied reinforcements (the blue number) reach 0, the battle will end as a defeat.
 
 The number of reinforcements when a war begins is defined by the scale of the attack (the attacker can choose how many members will be used on the war - the attack price rises accordingly) and the level of the attacked zone. The number and level of territories owned by the involved gangs also has a minor influence. It is always a good idea, when attacking, to employ more attackers than the number of defenders.
 
