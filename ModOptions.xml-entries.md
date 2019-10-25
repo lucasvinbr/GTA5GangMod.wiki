@@ -41,6 +41,8 @@ These entries take the "maxTurfValue" entry (sets max turf level) in considerati
 - **rewardMultiplierPerZone**, when not 0, makes the total reward from owning territories increase in a non-linear way; for example, if you own two territories and rewardMultiplierPerZone is 0.2 (that's 20%), the reward for each zone will be around 140% of the base value. The formula, without considering turf value, is: 
 > `([base turf reward] * ([base reward per zone] * (100% + ([rewardMultiplierPerZone] * [number of zones owned by the gang]))))`
 
+- **baseRewardPerZoneOwned** is the reward given by a minimum level zone, while **maxRewardPerZoneOwned** is the reward of a max-level zone.
+
 - **extraProfitForAIGangsFactor** multiplies the reward money from wars for the AI gangs: for example, if the AI wins a war and extraProfitForAIGangsFactor is 1.5, it gets the reward the player's gang would receive, but multiplied by 1.5. Setting this to a value smaller than 1 should make them receive less than the player from wars. This entry currently does not affect the rewards from territories.
 
 - **msTimeBetweenTurfRewards** defines how often (in miliseconds) all gangs should get the money from the zones they own. This affects all gangs.
