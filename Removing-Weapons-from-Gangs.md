@@ -26,4 +26,4 @@ After the edit, any Gang that had already bought the removed weapon will lose it
 
 **What if you want the weapon back in the Buyables list?**
 
-If you want it back, the best option is probably using the "Reset Weapon List and Prices to Defaults" ingame. You'll lose all the changes made manually (changing prices etc) and all removed weapons will be back. Gangs that had bought those weapons before you removed them **won't** have them back; they'll have to buy it again.
+If you want it back, the best option is probably using the "Reset Weapon List and Prices to Defaults" option ingame, in the menu opened with the B button by default (this option is inside the "Mod Settings Menu" submenu). You'll lose all the changes made manually (changing prices etc) and all removed weapons will be back. Gangs that had bought those weapons before you removed them **won't** have them back; they'll have to buy it again.
