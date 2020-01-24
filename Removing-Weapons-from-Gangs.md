@@ -14,7 +14,7 @@ A buyable/usable weapon in this list is declared like this:
 
 In it, the weapon's type (Double Barrel Shotgun in this example) and price ($210000) are defined. Those values can be edited, but the type must be a valid one (valid ones are defined here: https://github.com/crosire/scripthookvdotnet/blob/master/source/scripting_v3/GTA/Weapons/WeaponHash.cs ).
 
-So, in order to remove this weapon and prevent all Gangs **(including the one you control!)** from using it, you just have to delete this whole entry from your ModOptions file, starting with the <BuyableWeapon> until, and including, the </BuyableWeapon> text.
+So, in order to remove this weapon and prevent all Gangs **(including the one you control!)** from using it, you just have to delete this whole entry from your ModOptions file, starting with the \<BuyableWeapon\> until, and including, the \</BuyableWeapon\> text.
 
 It's probably better to edit files while the game isn't running in order to not have your changes overwritten, but you should also be fine if you Reload scripts fast enough (Reloading scripts is necessary in most cases).
 
