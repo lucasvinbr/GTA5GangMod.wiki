@@ -20,11 +20,21 @@ These entries take the "maxTurfValue" entry (sets max turf level) in considerati
 
 - **emptyZoneDuringWar**, when true, attempts to stop civilian peds and cars from spawning during wars.
 
+- **postWarBackupsAmount** defines how many "backup calls" are automatically made by the winners when a war ends. You may get either parachuting members or vehicles.
+
 ## Members
 
 - **ticksBetweenGangMemberAIUpdates** controls how often gang members "think" (bigger value = less often). Increasing this value may have a positive impact on performance, but may make them "dumber".
 
+- **ambientSpawningEnabled** enables/disables the spawning of members outside wars. If disabled, members won't spawn outside wars unless "requested" via backup calls.
+
 - **spawnedMemberLimit** defines the maximum number of members from all gangs coexisting at any time.
+
+- **gangMemberAggressiveness** controls how members from all gangs will behave when outside wars:
+  - when defensive, they will only start fights if they feel "threatened" (if someone fires a gun nearby or bumps into them, for example)
+  - when aggressive, they will start fights whenever they see members from another gang
+  - when very aggressive, they behave just like the aggressive, but also fighting police whenever they are sighted.
+
 
 ## Gangs
 
@@ -46,6 +56,10 @@ These entries take the "maxTurfValue" entry (sets max turf level) in considerati
 - **extraProfitForAIGangsFactor** multiplies the reward money from wars for the AI gangs: for example, if the AI wins a war and extraProfitForAIGangsFactor is 1.5, it gets the reward the player's gang would receive, but multiplied by 1.5. Setting this to a value smaller than 1 should make them receive less than the player from wars. This entry currently does not affect the rewards from territories.
 
 - **msTimeBetweenTurfRewards** defines how often (in miliseconds) all gangs should get the money from the zones they own. This affects all gangs.
+
+## Other
+
+- **loggerEnabled** has no ingame effect: it enables/disables the creation of GangAndTurfMod.log files. They can be useful when checking if things are running fine.
 
 ## Weapons
 
