@@ -53,7 +53,7 @@ These entries take the "maxTurfValue" entry (sets max turf level) in considerati
 ## Gang Money
 
 - **rewardMultiplierPerZone**, when not 0, makes the total reward from owning territories increase in a non-linear way; for example, if you own two territories and rewardMultiplierPerZone is 0.2 (that's 20%), the reward for each zone will be around 140% of the base value. The formula, without considering turf value, is: 
-> `([turf reward (min:baseRewardPerZoneOwned, max:maxRewardPerZoneOwned)] * ([base reward per zone] * (100% + ([rewardMultiplierPerZone] * [number of zones owned by the gang]))))`
+> `([turf reward (min:baseRewardPerZoneOwned, max:maxRewardPerZoneOwned)] * (100% + ([rewardMultiplierPerZone] * [number of zones owned by the gang])))`
 
 - **baseRewardPerZoneOwned** is the reward given by a minimum level zone, while **maxRewardPerZoneOwned** is the reward of a max-level zone.
 
