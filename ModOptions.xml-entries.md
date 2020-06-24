@@ -20,7 +20,7 @@ These entries take the "maxTurfValue" entry (sets max turf level) in considerati
 
 **All four "kills" entries above** affect both the attackers and defenders - for the attackers, the "Turf value" is actually the attack strength: massive, light etc.
 
-- **numSpawnsReservedForCarsDuringWars** reserves, during wars, a part of the spawnedMemberLimit for spawning cars. The bigger this value, the greater the amount of cars you'll see in a war. Setting this to a value too close or greater than the spawnedMemberLimit value can make the war "slow", with cars laying around and few or no members fighting on foot.
+- **thinkingCarLimit** limits the spawning of gang cars while they are heading for their destination (spawned by the ambient spawner or by wars; backup cars called by the player are always spawned). For example, if this is set to 1, there will be a maximum of one car "thinking" about where to go in a war. A car only counts towards this limit if it still has a vehicle blip attached to it (some gang cars can still drive around without it, but they're no longer directly controlled by the mod)
 
 - **emptyZoneDuringWar**, when true, attempts to stop civilian peds and cars from spawning during wars.
 
