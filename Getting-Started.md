@@ -8,9 +8,9 @@ If you've renamed your gang, you have probably noticed the other options in the 
 * Your gang does not own any territory in San Andreas (we'll address this problem later on);
 * You do not have registered any member variation.
 
-In order to have other gang members in your gang other than yourself, you must register them! That is possible via the _Gang Member Registration Controls Menu_, opened by default with **Shift + B** (you must have a pedestrian in front of you for the menu to open).
+In order to have other gang members in your gang other than yourself, you must register them! That is possible via the _Gang Member Registration Controls Menu_, opened by default with **Shift + B**.
 
-When the registration menu is opened, the pedestrian in front of you will be thrown upwards by a water hydrant explosion; that is just to point out that ped has been selected.
+When the registration menu is opened, the pedestrian in front of you will be thrown upwards by a water hydrant explosion; that is just to point out that ped has been selected. If no one was found in front of you, you'll be the one selected! You won't be thrown upwards the same way, but the effect is the same.
 
 The menu has some options referring to saving aspects of the ped. However, the "Member Color" and "Member Dressing Style" options don't really matter when registering members for your gang; they only matter for AI gangs, as they will pick their members according to their color and style (a gang that has the black color as its main color will try to pick members that have been marked with the black color, for example. The same counts for the dressing style). If you don't want to save that ped for AI gangs, you don't have to care about them.
 
