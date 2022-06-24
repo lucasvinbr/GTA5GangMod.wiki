@@ -39,7 +39,7 @@ As of update 1.3, wars are based on reinforcements, which are displayed on top o
 Members of both gangs will keep spawning close to their spawn points (displayed as blips on the map) for as long as there are reinforcements left.
 
 If you think your gang's spawn point could be placed in a better position, it may be a good idea to replace it:
-In the _Gang Controls Menu_, picking _War Options Menu_, and then the _Set allied spawn point to your position_ option should move your gang's spawn point to your position.
+In the _Gang Controls Menu_, picking _War Options Menu_, and then the _Set allied spawn point to your position_ option should move your gang's spawn point to your position. **Versions 1.5 and newer no longer have this feature, as spawns are now preset.**
 
 If the enemy reinforcements (displayed as the red number on top of the screen) go down to 0, it's a victory for you; however, if the allied reinforcements (the blue number) reach 0, the battle will end as a defeat.
 
